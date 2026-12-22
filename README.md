@@ -1,6 +1,7 @@
 # The Local Swell — Live Local Events MCP Server
 
 [![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-com.thelocalswell%2Fevents-0B6E66?style=flat-square)](https://registry.modelcontextprotocol.io/v0.1/servers?search=thelocalswell)
+[![The Local Swell MCP connector](https://glama.ai/mcp/connectors/com.thelocalswell/events/badges/score.svg)](https://glama.ai/mcp/connectors/com.thelocalswell/events)
 [![Transport](https://img.shields.io/badge/Transport-Streamable%20HTTP-0F172A?style=flat-square)](https://thelocalswell.com/api/mcp)
 [![Auth](https://img.shields.io/badge/Auth-None%20(Public%20Read--Only)-10B981?style=flat-square)](https://thelocalswell.com/.well-known/mcp/server-card.json)
 [![Coverage](https://img.shields.io/badge/Metros-42%20US%20%26%20GCC%20Cities-D95D24?style=flat-square)](https://thelocalswell.com/)
@@ -16,6 +17,7 @@ Refreshed every **2 hours** directly from official venue, museum, park, universi
 | Property | Value |
 | :--- | :--- |
 | **Registry ID** | `com.thelocalswell/events` |
+| **Glama Connector** | [glama.ai/mcp/connectors/com.thelocalswell/events](https://glama.ai/mcp/connectors/com.thelocalswell/events) |
 | **Streamable HTTP URL** | `https://thelocalswell.com/api/mcp` |
 | **Server Card (SEP-2127)** | `https://thelocalswell.com/.well-known/mcp/server-card.json` |
 | **Discovery Manifest** | `https://thelocalswell.com/.well-known/mcp.json` |
