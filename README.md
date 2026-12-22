@@ -1,4 +1,6 @@
 # The Local Swell — Live Local Events MCP Server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-velerian-inc-the-local-swell-mcp-09b8c53c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-velerian-inc-the-local-swell-mcp-09b8c53c)
+
 
 [![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-com.thelocalswell%2Fevents-0B6E66?style=flat-square)](https://registry.modelcontextprotocol.io/v0.1/servers?search=thelocalswell)
 [![The Local Swell MCP connector](https://glama.ai/mcp/connectors/com.thelocalswell/events/badges/score.svg)](https://glama.ai/mcp/connectors/com.thelocalswell/events)
