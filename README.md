@@ -70,8 +70,9 @@ claude mcp add --transport http the-local-swell https://thelocalswell.com/api/mc
 
 ---
 
-## Available MCP Tools (6) & Resources (1)
+## Available MCP Tools (7), Resources (2) & Prompts (2)
 
+### Tools
 | Tool | Description | Key Parameters |
 | :--- | :--- | :--- |
 | `list_metros` | List all 42 active US & Arabian Gulf metros with live event counts, timezones, and feed URLs | `region` (`all` \| `us` \| `gcc`) |
@@ -80,14 +81,22 @@ claude mcp add --transport http the-local-swell https://thelocalswell.com/api/mc
 | `get_event_details` | Fetch full verified metadata, provenance links, venue coordinates, and `.ics` export for an event slug | `slug` |
 | `get_venue_schedule` | List upcoming shows and calendar feeds for any canonical venue | `metro`, `venue` |
 | `find_nearby_events` | Spatial radius search around any latitude/longitude across all active metros | `lat`, `lng`, `radiusMiles`, `freeOnly`, `limit` |
+| `compare_metros` | Compare 2–6 metros side-by-side by live event volume, free-event ratio, weekend density, and top categories | `metros` |
 
-**Resource:** `localswell://metros` — full JSON directory of all 42 active metros.
+### Resources
+- `localswell://metros` — full JSON directory of all 42 active US & GCC metros.
+- `localswell://insights` — live cross-metro cultural benchmarks (total events, free-event ratios, weekend density, and top categories across all 42 metros).
+
+### Prompts
+- `plan_weekend_itinerary` — guided workflow to plan a curated Fri–Sun (US) or Thu–Sat (GCC) weekend itinerary for any metro & vibe.
+- `find_free_family_weekend` — guided workflow to find verified free family-friendly and library events in any metro this weekend.
 
 ---
 
 ## Example Prompts
 
 - *"What free live music or outdoor events are happening in Des Moines this weekend?"*
+- *"Compare live event density and free-event ratios across Austin, Nashville, and Denver."*
 - *"Build a Friday night date-night itinerary in Austin under $30."*
 - *"What's happening tonight in Dubai near Downtown or Al Quoz?"*
 - *"Find family-friendly indoor events in Minneapolis tomorrow."*
